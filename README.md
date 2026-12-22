@@ -32,42 +32,42 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-21 by Central Bank of The Gambia — 32 rates. Updated 2026-12-21.</summary>
+<summary>Table as text: published 2026-12-22 by Central Bank of The Gambia — 32 rates. Updated 2026-12-22.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AED | GMD | indicative | 19.96 |
-| AUD | GMD | indicative | 47.22 |
-| BRL | GMD | indicative | 12.65 |
-| CAD | GMD | indicative | 50.86 |
-| CHF | GMD | indicative | 87.09 |
-| CNY | GMD | indicative | 10.94 |
-| DKK | GMD | indicative | 10.5512 |
+| AED | GMD | indicative | 19.82 |
+| AUD | GMD | indicative | 47.21 |
+| BRL | GMD | indicative | 12.81 |
+| CAD | GMD | indicative | 50.58 |
+| CHF | GMD | indicative | 87.31 |
+| CNY | GMD | indicative | 10.85 |
+| DKK | GMD | indicative | 10.4128 |
 | EGP | GMD | indicative | 1.35 |
-| EUR | GMD | indicative | 83.5 |
-| GBP | GMD | indicative | 97.23 |
-| GHS | GMD | indicative | 6.24 |
-| GNF | GMD | indicative | 0.0084 |
-| HKD | GMD | indicative | 9.36 |
-| INR | GMD | indicative | 0.8 |
-| JPY | GMD | indicative | 0.4527 |
-| KWD | GMD | indicative | 233.73 |
+| EUR | GMD | indicative | 83.81 |
+| GBP | GMD | indicative | 95.89 |
+| GHS | GMD | indicative | 6.33 |
+| GNF | GMD | indicative | 0.0085 |
+| HKD | GMD | indicative | 9.29 |
+| INR | GMD | indicative | 0.79 |
+| JPY | GMD | indicative | 0.4502 |
+| KWD | GMD | indicative | 232.89 |
 | LKR | GMD | indicative | 0.22 |
 | NGN | GMD | indicative | 0.05 |
-| NOK | GMD | indicative | 7.2614 |
-| NZD | GMD | indicative | 39.3 |
-| PHP | GMD | indicative | 1.15 |
-| SAR | GMD | indicative | 19.55 |
-| SEK | GMD | indicative | 6.9573 |
-| SGD | GMD | indicative | 56.37 |
-| SLE | GMD | indicative | 3.25 |
-| THB | GMD | indicative | 2.16 |
-| TRY | GMD | indicative | 1.43 |
-| TWD | GMD | indicative | 2.21 |
-| USD | GMD | indicative | 73.3 |
-| XDR | GMD | indicative | 97.49 |
-| XOF | GMD | indicative | 0.123568 |
-| ZAR | GMD | indicative | 4.16 |
+| NOK | GMD | indicative | 7.3007 |
+| NZD | GMD | indicative | 39.04 |
+| PHP | GMD | indicative | 1.13 |
+| SAR | GMD | indicative | 19.41 |
+| SEK | GMD | indicative | 6.9222 |
+| SGD | GMD | indicative | 55.93 |
+| SLE | GMD | indicative | 3.21 |
+| THB | GMD | indicative | 2.13 |
+| TRY | GMD | indicative | 1.41 |
+| TWD | GMD | indicative | 2.2 |
+| USD | GMD | indicative | 72.78 |
+| XDR | GMD | indicative | 96.72 |
+| XOF | GMD | indicative | 0.124258 |
+| ZAR | GMD | indicative | 4.11 |
 
 </details>
 
